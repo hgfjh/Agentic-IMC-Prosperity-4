@@ -77,9 +77,9 @@ python scripts\preflight_candidates.py --paths algorithm.py --roots --output tas
 - [x] Stage curated public-release files
 - [x] Commit release snapshot
 - [x] Rename local branch to `main`
-- [ ] Confirm GitHub authentication
-- [ ] Create public GitHub repository `Agentic-IMC-Prosperity-4`
-- [ ] Push local branch to GitHub
+- [x] Confirm GitHub authentication
+- [x] Create public GitHub repository `Agentic-IMC-Prosperity-4`
+- [x] Push local branch to GitHub
 
 ## Notes
 
@@ -90,3 +90,6 @@ python scripts\preflight_candidates.py --paths algorithm.py --roots --output tas
 - Requested repository title/name: `Agentic IMC Prosperity 4`. GitHub repo names normally use a URL-safe slug, so use `Agentic-IMC-Prosperity-4` and set description/title text to the requested phrase.
 - `gh --version` passed.
 - `gh auth status` failed: active account token is invalid. Need GitHub CLI re-auth before remote create/push can complete.
+- Re-auth confirmed through Windows keyring.
+- Public repository created and pushed: `https://github.com/hgfjh/Agentic-IMC-Prosperity-4`
+- Local `main` tracks `origin/main`.
