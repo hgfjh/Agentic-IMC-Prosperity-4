@@ -1,0 +1,3 @@
+# Runtime code uses the Python standard library.
+# Pytest is needed for the public verification suite.
+pytest>=8

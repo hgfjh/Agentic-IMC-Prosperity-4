@@ -1,0 +1,26 @@
+# Python/runtime noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+
+# Local editor and agent state
+.vscode/
+.codex/
+Microsoft/
+
+# Research scratch output
+tasks/generated/
+tests/_tmp/
+candidates/generated/
+PERFORMANCE_LOGS/
+
+# Large round data can be restored from the original competition release.
+# Keep documentation/code public; keep bulky CSV/log artifacts out of the repo.
+ROUND_*/
+TUTORIAL_ROUND_*/
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
