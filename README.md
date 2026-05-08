@@ -1,6 +1,6 @@
 # IMC Prosperity 4 Research Infrastructure
 
-Final IMC Prosperity 4 placement: ____
+Final IMC Prosperity 4 placement: #1307, #350 in the US
 
 This repository is my public write-up and code artifact from IMC Prosperity 4. The trading bot matters, but the main story is the research system around it: a local MCP server, durable experiment sessions, replay tooling, candidate registries, and an agentic/genetic-style loop for proposing, testing, keeping, and discarding ideas.
 
@@ -85,6 +85,8 @@ The root directory has a lot of historical scratch output in my local workspace.
 This was a practical test of whether an agentic research loop can be made less hand-wavy. The system did not magically find alpha. It made the failures cheaper, the evidence harder to lose, and the next experiment easier to choose.
 
 That is the part I am proud of: building a research workflow that could survive noisy data, stale hypotheses, transport timeouts, generated-code mistakes, overfit local winners, and the temptation to trust one lucky backtest.
+
+If you have a questions, comments, or suggestions to improve this project, feel free to reach out to me at oio3@cornell.edu.
 
 ## License
 
